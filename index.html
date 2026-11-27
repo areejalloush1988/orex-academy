@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#000000">
+  <meta name="description" content="تعلّم التداول بالعربية مع أكاديمية أوركس. استكشف دورات أساسيات الأسواق والتحليل الفني وإدارة المخاطر وطبّق ما تتعلّمه في مختبر السوق.">
+  <title>أوركس | أكاديمية التداول</title>
+  <link rel="icon" type="image/png" href="assets/icon.png">
+  <link rel="preload" href="assets/arabic-bold.woff" as="font" type="font/woff" crossorigin>
+  <link rel="preload" href="assets/arabic-regular.woff" as="font" type="font/woff" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="home.css">
+  <script src="curriculum.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <svg xmlns="http://www.w3.org/2000/svg" class="symbol-bank" aria-hidden="true" focusable="false">
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M3 4.5c3.2-.8 6-.3 9 1.6 3-1.9 5.8-2.4 9-1.6v14c-3.2-.8-6-.3-9 1.6-3-1.9-5.8-2.4-9-1.6zM12 6.1v14"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.2"/><path d="m10 8.5 5.5 3.5-5.5 3.5z"/></symbol>
+    <symbol id="i-person" viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.5"/><path d="M4.5 20v-1a7.5 6 0 0 1 15 0v1"/></symbol>
+    <symbol id="i-gold" viewBox="0 0 24 24"><path d="m8.8 4.5-1.6 5.9h9.6l-1.6-5.9zM3.1 13.3 1.5 19h9.3l-1.5-5.7zm11.6 0L13.2 19h9.3l-1.6-5.7z"/></symbol>
+    <symbol id="i-fx" viewBox="0 0 24 24"><circle cx="9.2" cy="9" r="6.2"/><path d="M7 9h4.3m-2-2.3v4.6m6-4.4a6.4 6.4 0 1 1-7.2 8.6m5.1.1h4"/></symbol>
+    <symbol id="i-oil" viewBox="0 0 24 24"><path d="M12 2.3c2.2 3.7 7.3 8.7 7.3 12.5a7.3 7.3 0 0 1-14.6 0C4.7 11 9.8 6 12 2.3Z"/><path d="M8.4 15.6a4 4 0 0 0 3.6 3.5"/></symbol>
+    <symbol id="i-indices" viewBox="0 0 24 24"><path d="M3 20.5h18M5 17v-4m4.5 4V9m5 8v-6m4.5 6V6M3 10l6-5 4.5 2L20.5 2"/></symbol>
+    <symbol id="i-candles" viewBox="0 0 24 24"><path d="M5 6V3m0 14v4m7-10v-7m0 14v3m7-13V2m0 12v4"/><rect x="3.1" y="6" width="3.8" height="11" rx=".5"/><rect x="10.1" y="11" width="3.8" height="7" rx=".5"/><rect x="17.1" y="8" width="3.8" height="6" rx=".5"/></symbol>
+    <symbol id="i-layers" viewBox="0 0 24 24"><path d="m3 8 9-5 9 5-9 5zm0 4.5 9 5 9-5m-18 4.4 9 5 9-5"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m4.5 12 5 5 10-10"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="2.5" y="5" width="19" height="14" rx="2"/><path d="m3.5 6 8.5 6.8L20.5 6"/></symbol>
+    <symbol id="i-pause" viewBox="0 0 24 24"><path d="M8 5v14M16 5v14" stroke-width="2.5"/></symbol>
+    <symbol id="i-note" viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8.5 8h7m-7 4h7m-7 4h4"/></symbol>
+  </svg>
+  <a class="skip" href="#main">تخطّ إلى المحتوى</a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="#home" aria-label="أوركس، الصفحة الرئيسية">
+        <img src="assets/wordmark.webp" alt="OREX" width="520" height="148">
+        <span lang="en" dir="ltr">TRADING ACADEMY</span>
+      </a>
+      <nav class="main-nav" id="main-nav" aria-label="القائمة الرئيسية">
+        <a class="nav-link current" href="#home" aria-current="location">الرئيسية</a>
+        <a class="nav-link" href="#courses">الدورات التدريبية</a>
+        <a class="nav-link" href="#lab">مختبر السوق</a>
+        <a class="nav-link" href="#about">عن أوركس</a>
+      </nav>
+      <div class="header-actions">
+        <a class="workspace-link" href="#workspace"><svg class="icon" aria-hidden="true"><use href="#i-person"/></svg><span>مساحة التعلّم</span></a>
+        <button class="menu-button" id="menu-button" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="فتح القائمة"><svg class="icon"><use href="#i-menu"/></svg></button>
+      </div>
+    </div>
+  </header>
+  <nav class="design-switch" id="design-switch" aria-label="معاينة تصاميم الواجهة" hidden>
+    <div class="shell design-switch-inner">
+      <span>معاينة التصاميم</span>
+      <a href="?design=1" data-design="1">١ · أفق دبي</a>
+      <a href="?design=2" data-design="2">٢ · ورشة الشموع</a>
+      <a href="?design=3" data-design="3">٣ · دفتر المخاطرة</a>
+    </div>
+  </nav>
+  <main id="main">
+    <section class="home-intro" id="home" aria-labelledby="main-title">
+      <div class="city-intro">
+        <div class="city-picture" role="img" aria-label="مشهد توضيحي لأفق دبي وأضواء شارع الشيخ زايد عند الغروب"></div>
+        <div class="shell city-content">
+          <div class="city-copy">
+            <p class="eyebrow"><span></span>دورات التداول بالعربية</p>
+            <h1 id="main-title">الأسواق المالية<br><em>من أين تبدأ؟</em></h1>
+            <p class="intro-description">لماذا يظهر لليورو سعران على الشاشة؟ ابدأ بقراءة سعر الشراء وسعر البيع، ثم تعلّم كيف تصف حركة السعر وتحسب مخاطرة الصفقة.</p>
+            <div class="intro-actions">
+              <a class="btn btn-primary" href="#courses">استكشف الدورات</a>
+              <a class="intro-link" href="#lesson/fundamentals/3">جرّب درس فرق السعر</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <template id="home-workshop">
+      <div class="workshop-intro">
+        <div class="shell workshop-layout">
+          <figure class="workshop-portrait">
+            <img src="assets/workshop-instructor.webp" srcset="assets/workshop-instructor-small.webp 600w, assets/workshop-instructor.webp 1100w" sizes="(max-width: 680px) 100vw, 48vw" alt="مشهد توضيحي لمدرّبة تشرح رسماً للشموع على لوحة ورقية" width="1100" height="1375" fetchpriority="high">
+          </figure>
+          <div class="workshop-copy">
+            <p class="eyebrow"><span></span>من دورة التحليل الفني</p>
+            <h1 id="main-title">كيف تقرأ <em>شمعة واحدة؟</em></h1>
+            <p class="intro-description">أين بدأ السعر وأين انتهى؟ انظر إلى الأرقام الأربعة من جلسة افتراضية، ثم افتح الدرس لترى كيف يرسم الفرق بينها جسم الشمعة وظلّيها.</p>
+            <dl class="candle-sample" aria-label="أسعار جلسة افتراضية">
+              <div><dt>الافتتاح</dt><dd>100</dd></div>
+              <div><dt>الأعلى</dt><dd>108</dd></div>
+              <div><dt>الأدنى</dt><dd>97</dd></div>
+              <div><dt>الإغلاق</dt><dd>104</dd></div>
+            </dl>
+            <div class="intro-actions">
+              <a class="btn btn-primary" href="#lesson/technical/1">افتح درس الشموع</a>
+              <a class="intro-link" href="#lab">جرّب مختبر السوق</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </template>
+    <template id="home-journal">
+      <div class="journal-intro">
+        <div class="shell journal-layout">
+          <div class="journal-heading">
+            <p class="eyebrow"><span></span>من دورة إدارة المخاطر<span></span></p>
+            <h1 id="main-title">كم درهماً <em>تخاطر به؟</em></h1>
+            <p class="intro-description">أمامك رصيد افتراضي. غيّر نسبة المخاطرة وشاهد قيمتها بالدرهم، ثم افتح الدرس لتطبّق الحساب على مثال آخر.</p>
+          </div>
+          <div class="journal-bench">
+            <picture class="journal-photo">
+              <source media="(max-width: 680px)" srcset="assets/risk-desk-small.webp">
+              <img src="assets/risk-desk.webp" alt="دفتر تخطيط وآلة حاسبة على طاولة عمل" width="1600" height="800" fetchpriority="high">
+            </picture>
+            <div class="risk-exercise" data-balance="8000">
+              <p class="exercise-balance">الرصيد الافتراضي <strong><bdi>8,000</bdi> درهم</strong></p>
+              <fieldset>
+                <legend>اختر نسبة المخاطرة</legend>
+                <div class="risk-rates">
+                  <label><input type="radio" name="risk-rate" id="rate-half" value="0.5" checked><span dir="ltr">0.5%</span></label>
+                  <label><input type="radio" name="risk-rate" id="rate-one" value="1"><span dir="ltr">1%</span></label>
+                  <label><input type="radio" name="risk-rate" id="rate-two" value="2"><span dir="ltr">2%</span></label>
+                </div>
+              </fieldset>
+              <div class="risk-result"><span id="budget-label">مبلغ المخاطرة في المثال</span>
+                <output for="rate-half rate-one rate-two" aria-labelledby="budget-label" aria-live="polite" aria-atomic="true"><bdi id="risk-amount">40</bdi> درهم</output>
+              </div>
+              <div class="journal-actions"><a class="intro-link" href="#lesson/risk/1">افتح درس حساب المخاطرة</a><a class="journal-courses" href="#courses">كل الدورات</a></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </template>
+    <script src="home-designs.js"></script>
+    <div class="market-band" aria-label="الأسواق في مختبر أوركس">
+      <div class="shell market-inner">
+        <div class="market-intro"><span class="accent-rule"></span>أسواق ندرسها</div>
+        <a class="market-item" href="#lab" data-market-jump="gold" aria-label="جرّب تمرين الذهب"><svg class="market-icon"><use href="#i-gold"/></svg><span><b>الذهب</b><small lang="en">XAU/USD</small></span></a>
+        <a class="market-item" href="#lab" data-market-jump="forex" aria-label="جرّب تمرين العملات"><svg class="market-icon"><use href="#i-fx"/></svg><span><b>العملات</b><small lang="en">EUR/USD</small></span></a>
+        <a class="market-item" href="#lab" data-market-jump="oil" aria-label="جرّب تمرين النفط"><svg class="market-icon"><use href="#i-oil"/></svg><span><b>النفط</b><small lang="en">WTI</small></span></a>
+        <a class="market-item" href="#lab" data-market-jump="index" aria-label="جرّب تمرين المؤشرات"><svg class="market-icon"><use href="#i-indices"/></svg><span><b>المؤشرات</b><small lang="en">S&amp;P 500</small></span></a>
+      </div>
+    </div>
+    <section class="courses section shell" id="courses" aria-labelledby="courses-title">
+      <div class="section-heading">
+        <div><h2 id="courses-title">الدورات التدريبية</h2>
+        <p class="section-desc">ابدأ بأساسيات التداول، أو انتقل مباشرةً إلى تحليل الشارت وحساب المخاطرة.</p></div>
+        <div class="filters" aria-label="تصفية الدورات حسب المستوى" role="group">
+          <button type="button" data-filter="all" class="active" aria-pressed="true">الكل</button>
+          <button type="button" data-filter="beginner" aria-pressed="false">مبتدئ</button>
+          <button type="button" data-filter="intermediate" aria-pressed="false">متوسط</button>
+        </div>
+      </div>
+      <div class="course-grid" id="course-grid"></div>
+      <p class="visually-hidden" id="filter-status" aria-live="polite"></p>
+      <noscript>شغّل جافاسكربت في المتصفح لفتح الدورات والتمارين التفاعلية.</noscript>
+    </section>
+    <section class="lab section" id="lab" aria-labelledby="lab-title">
+      <div class="shell lab-grid">
+        <div class="lab-copy">
+          <p class="eyebrow"><span></span>تدريب تفاعلي</p>
+          <h2 id="lab-title">مختبر السوق</h2>
+          <p class="section-desc">اختر سوقاً وحدّد شمعة على الرسم. قارن سعر الافتتاح بالإغلاق، ثم اختبر قراءتك لحركة الجلسة.</p>
+          <label class="field-label" for="market-select">السوق التدريبي</label>
+          <div class="select-wrap"><select id="market-select"><option value="gold">الذهب</option><option value="forex">العملات</option><option value="oil">النفط</option><option value="index">المؤشرات</option></select></div>
+          <div class="lab-question">
+            <h3>كيف أغلقت الشمعة المحدّدة؟</h3>
+            <div class="lab-answers" role="group" aria-label="اتجاه شمعة التدريب">
+              <button type="button" data-lab-answer="up">أعلى من الافتتاح</button>
+              <button type="button" data-lab-answer="down">أدنى من الافتتاح</button>
+              <button type="button" data-lab-answer="flat">عند الافتتاح</button>
+            </div>
+            <p id="lab-feedback" class="lab-feedback" role="status">قارن بين القيم الظاهرة أسفل الرسم.</p>
+          </div>
+        </div>
+        <div class="chart-card">
+          <div class="chart-heading"><div><span class="chart-caption">تدريب على الشموع</span><h3 id="chart-instrument"></h3></div><span class="simulation"><svg class="icon" aria-hidden="true"><use href="#i-candles"/></svg>بيانات افتراضية</span></div>
+          <div class="chart-wrap" id="chart-wrap"></div>
+          <div class="scrubber"><label for="candle-range">الجلسة <b id="session-number"></b></label><input id="candle-range" type="range" min="1" max="18" value="12" dir="ltr"><span>من 18</span></div>
+          <dl class="quotes" id="quotes"></dl>
+        </div>
+      </div>
+    </section>
+    <section class="about section shell" id="about" aria-labelledby="about-title">
+      <figure class="about-photo"><img src="assets/dubai-classroom.webp" loading="lazy" width="768" height="512" alt="مشهد توضيحي لمتدرّبين يدوّنون ملاحظاتهم في ورشة"></figure>
+      <div class="about-copy">
+        <p class="eyebrow"><span></span>من نحن</p>
+        <h2 id="about-title">عن أكاديمية أوركس</h2>
+        <p>أوركس مشروع في دبي يقدّم تعليماً مالياً باللغة العربية. صمّمنا الدورات لمن يفتح شاشة الأسعار للمرة الأولى، ولمن يعرف أساسيات التداول ويريد أن يقرأ الرسم البياني ويحسب مخاطره بنفسه.</p>
+        <h3>كيف تتعلّم معنا؟</h3>
+        <p>تبدأ بمثال قصير، تختبر فهمك بسؤال، ثم تقرأ تفسير الإجابة. وفي مختبر السوق تختار بين الذهب والعملات والنفط والمؤشرات لتقارن بنفسك بين الافتتاح والإغلاق على بيانات افتراضية.</p>
+        <p>الدروس ذاتية الوتيرة. يمكنك متابعة آخر درس من مساحة التعلّم على نفس المتصفح، ومراسلة فريق أوركس في دبي للاستفسار عن المحتوى والدورات.</p>
+        <a class="contact-link" href="#contact"><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg>بيانات التواصل</a>
+      </div>
+    </section>
+    <section class="companies" id="companies" aria-labelledby="companies-title">
+      <div class="shell companies-inner">
+        <div class="companies-heading">
+          <h2 id="companies-title">شركات نتعامل معها</h2>
+          <button type="button" id="ticker-control" class="ticker-control" aria-controls="company-ticker" hidden><svg class="icon" aria-hidden="true"><use href="#i-pause"/></svg><span>إيقاف الحركة</span></button>
+        </div>
+        <div class="ticker-window" id="company-ticker" dir="ltr">
+          <div class="company-track">
+            <ul class="company-group" aria-label="مواقع الشركات">
+              <li><a class="company-name equiti" href="https://www.equiti.com/uae-en/" target="_blank" rel="noopener noreferrer"><strong lang="en">Equiti</strong><span dir="rtl">إكويتي</span></a></li>
+              <li><a class="company-name adss" href="https://www.adss.com/" target="_blank" rel="noopener noreferrer"><strong lang="en">ADSS</strong><span dir="rtl">إيه دي إس إس</span></a></li>
+              <li><a class="company-name capital" href="https://capital.com/en-ae" target="_blank" rel="noopener noreferrer"><strong lang="en">Capital.com</strong><span dir="rtl">كابيتال دوت كوم</span></a></li>
+              <li><a class="company-name binance" href="https://www.binance.com/en-AE" target="_blank" rel="noopener noreferrer"><strong lang="en">Binance</strong><span dir="rtl">باينانس</span></a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer id="contact">
+    <div class="shell footer-inner">
+      <div class="footer-identity">
+        <a class="brand footer-brand" href="#home" aria-label="أوركس، الرئيسية"><img src="assets/wordmark.webp" width="520" height="148" alt="OREX"><span dir="ltr" lang="en">TRADING ACADEMY</span></a>
+        <p>دورات وتمارين عربية تساعدك على فهم حركة الأسعار وقياس المخاطرة قبل اتخاذ قرارك.</p>
+      </div>
+      <nav class="footer-col" aria-label="روابط الأكاديمية"><h3>الأكاديمية</h3><a href="#about">عن أوركس</a><a href="#courses">الدورات التدريبية</a><a href="#lab">مختبر السوق</a><a href="terms.html">الشروط والأحكام</a></nav>
+      <div class="footer-col">
+        <h3>تواصل معنا</h3>
+        <a href="mailto:info@orexae.com"><bdi dir="ltr">info@orexae.com</bdi></a>
+        <a href="tel:+971588308855">موبايل <bdi dir="ltr">+971 58 830 8855</bdi></a>
+        <a href="tel:+97145767356">هاتف <bdi dir="ltr">04 576 7356</bdi></a>
+        <a class="contact-site" href="https://areejalloush1988.github.io/orex-academy/">الموقع الإلكتروني<bdi dir="ltr">areejalloush1988.github.io/<wbr>orex-academy/</bdi></a>
+      </div>
+      <div class="footer-col"><h3>عنوان أوركس</h3><address>مكتب 607، ون سنترال<br>مركز دبي التجاري العالمي<br>دبي، الإمارات العربية المتحدة</address></div>
+    </div>
+    <div class="shell footer-base"><span>© أوركس للتداول</span><p>المحتوى للتثقيف المالي. التداول ينطوي على مخاطر خسارة رأس المال.</p></div>
+  </footer>
+  <dialog id="reader" aria-labelledby="reader-title"><div class="reader-frame"><div class="reader-bar"><span><svg class="icon" aria-hidden="true"><use href="#i-book"/></svg>مساحة التعلّم</span><button type="button" class="icon-button" id="reader-close" aria-label="إغلاق والعودة إلى الموقع"><svg class="icon"><use href="#i-close"/></svg></button></div><div id="reader-content" class="reader-content"></div></div></dialog>
+</body>
+</html>
