@@ -9,8 +9,9 @@
   <link rel="icon" type="image/png" href="assets/icon.png">
   <link rel="preload" href="assets/arabic-bold.woff" as="font" type="font/woff" crossorigin>
   <link rel="preload" href="assets/arabic-regular.woff" as="font" type="font/woff" crossorigin>
-  <link rel="stylesheet" href="style.css">
-  <link rel="stylesheet" href="home.css">
+  <script>if (window.self !== window.top) document.documentElement.classList.add("embedded");</script>
+  <link rel="stylesheet" href="style.css?v=velvet-1">
+  <link rel="stylesheet" href="home.css?v=velvet-1">
   <script src="curriculum.js" defer></script>
   <script src="app.js" defer></script>
 </head>
@@ -62,11 +63,19 @@
   <main id="main">
     <section class="home-intro" id="home" aria-labelledby="main-title">
       <div class="city-intro">
-        <div class="city-picture" role="img" aria-label="مشهد توضيحي لأفق دبي وأضواء شارع الشيخ زايد عند الغروب"></div>
         <div class="shell city-content">
-          <div class="city-copy">
+          <div class="city-heading">
             <p class="eyebrow"><span></span>دورات التداول بالعربية</p>
-            <h1 id="main-title">الأسواق المالية<br><em>من أين تبدأ؟</em></h1>
+            <h1 id="main-title">الأسواق المالية <em>من أين تبدأ؟</em></h1>
+          </div>
+          <figure class="city-picture">
+            <img src="assets/city-at-dusk.webp"
+                 srcset="assets/city-at-dusk-small.webp 800w, assets/city-at-dusk.webp 1672w"
+                 sizes="(max-width: 760px) 94vw, (max-width: 1450px) 53vw, 742px"
+                 width="1672" height="941" fetchpriority="high"
+                 alt="أفق دبي وأضواء شارع الشيخ زايد عند الغروب">
+          </figure>
+          <div class="city-details">
             <p class="intro-description">لماذا يظهر لليورو سعران على الشاشة؟ ابدأ بقراءة سعر الشراء وسعر البيع، ثم تعلّم كيف تصف حركة السعر وتحسب مخاطرة الصفقة.</p>
             <div class="intro-actions">
               <a class="btn btn-primary" href="#courses">استكشف الدورات</a>

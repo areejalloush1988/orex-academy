@@ -2,14 +2,15 @@
 @font-face{font-family:Orex Arabic;src:url(assets/arabic-bold.woff) format("woff");font-style:normal;font-weight:700;font-display:swap}
 :root{
   color-scheme:dark;
-  --black:#000000; --canvas:#0c0c0c; --panel:#171717; --raised:#202020;
-  --line:#36332e; --gold-line:#716040; --gold-wash:#30291d;
+  --black:#000; --canvas:#080808; --panel:#10100f; --raised:#171613;
+  --line:#342e24; --gold-line:#716040; --gold-wash:#30291d;
   --gold:#e1b971; --gold-light:#f3d7a0; --ink:#f3f0e9;
   --body-text:#d0cbc1; --muted:#b9b4ab; --on-gold:#211a10; --focus:#f2cc86;
   --body:"Orex Arabic",Tahoma,Arial,sans-serif; --latin:Arial,Helvetica,sans-serif;
 }
 *{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:84px}
+html{scroll-behavior:smooth;scroll-padding-top:84px;scrollbar-color:#75664c var(--black);scrollbar-width:thin}
+html.embedded{scroll-padding-top:1rem}
 body{margin:0;background:var(--canvas);color:var(--ink);font:400 1rem/1.85 var(--body);text-align:start}
 body.reader-open{overflow:hidden}
 button,input,select{font:inherit}
@@ -30,9 +31,10 @@ img{display:block;max-width:100%}
 .shell{width:min(1290px,89%);margin-inline:auto}
 
 .site-header{position:sticky;top:0;z-index:5;background:var(--black);border-bottom:1px solid var(--line)}
+.embedded .site-header{position:relative}
 .header-inner,.legal-nav{min-height:75px;display:grid;align-items:center;grid-template-columns:1fr auto 1fr;gap:2rem}
 .brand{display:inline-flex;flex:none;flex-direction:column;align-items:center;justify-content:center;gap:5px;width:111px;line-height:1.1}
-.brand img{width:100%;height:auto;mix-blend-mode:lighten}
+.brand img{width:100%;height:auto;object-fit:contain;mix-blend-mode:lighten;filter:contrast(1.045)}
 .brand span{font:700 .48rem/1.1 var(--latin);letter-spacing:.3em;color:#e8c482;padding-left:.3em;white-space:nowrap}
 .main-nav{display:flex;align-self:stretch;gap:clamp(1.2rem,2.7vw,2.9rem)}
 .nav-link{display:grid;align-items:center;position:relative;font-size:.94rem;color:var(--ink);white-space:nowrap}
@@ -53,7 +55,7 @@ img{display:block;max-width:100%}
 .btn-primary:hover{background:linear-gradient(110deg,var(--gold),#fae4b8)}
 .btn-small{min-height:40px;font-size:.88rem;padding:.42rem 1rem}
 
-.market-band{background:var(--panel);border-block:1px solid var(--line)}
+.market-band{background:var(--black);border-block:1px solid var(--line)}
 .market-inner{min-height:79px;display:grid;grid-template-columns:.98fr repeat(4,1fr);align-items:center}
 .market-intro{display:flex;align-items:center;gap:.6rem;color:var(--gold-light);font-size:.96rem;font-weight:700}
 .accent-rule{width:20px}
@@ -137,13 +139,13 @@ select{width:100%;appearance:none;color:var(--ink);background:var(--panel);borde
 .contact-link{margin-top:.49rem;color:var(--gold);border:1px solid var(--gold-line);padding:.42rem .88rem;background:var(--panel)}
 .contact-link:hover{background:var(--gold-wash)}
 
-.companies{padding:clamp(30px,3.9vw,59px) 0;background:var(--panel);border-block:1px solid var(--line)}
+.companies{padding:clamp(30px,3.9vw,59px) 0;background:var(--black);border-block:1px solid var(--line)}
 .companies-heading{align-items:center;margin-bottom:1.05rem}
 .companies h2{font-size:clamp(1.45rem,2.5vw,2.32rem)}
 .ticker-control{background:transparent;border:1px solid var(--gold-line);color:var(--gold);padding:.37rem .73rem;font-size:.82rem;white-space:nowrap}
 .ticker-control:hover{background:var(--gold-wash)}
 .ticker-control .icon{width:1rem;height:1rem}
-.ticker-window{--group-width:max(100%,880px);overflow:hidden;border:1px solid var(--line);border-radius:11px;background:var(--panel)}
+.ticker-window{--group-width:max(100%,880px);overflow:hidden;border:1px solid var(--line);border-radius:11px;background:var(--black)}
 .company-track{display:flex;direction:ltr}
 .company-group{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));flex:0 0 100%;min-width:0;list-style:none;padding:0;margin:0}
 .company-group li{position:relative;display:grid;place-items:center;min-width:0}
