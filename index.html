@@ -6,14 +6,14 @@
   <meta name="theme-color" content="#000000">
   <meta name="description" content="تعلّم التداول بالعربية مع أكاديمية أوركس. استكشف دورات أساسيات الأسواق والتحليل الفني وإدارة المخاطر وطبّق ما تتعلّمه في مختبر السوق.">
   <title>أوركس | أكاديمية التداول</title>
-  <link rel="icon" type="image/png" href="assets/icon.png">
+  <link rel="icon" type="image/png" href="assets/orex-symbol-gold.png">
   <link rel="preload" href="assets/arabic-bold.woff" as="font" type="font/woff" crossorigin>
   <link rel="preload" href="assets/arabic-regular.woff" as="font" type="font/woff" crossorigin>
   <script>if (window.self !== window.top) document.documentElement.classList.add("embedded");</script>
-  <link rel="stylesheet" href="style.css?v=white-logos-1">
-  <link rel="stylesheet" href="home.css?v=white-logos-1">
+  <link rel="stylesheet" href="style.css?v=brand-chart-1">
+  <link rel="stylesheet" href="home.css?v=brand-chart-1">
   <script src="curriculum.js" defer></script>
-  <script src="app.js" defer></script>
+  <script src="app.js?v=brand-chart-1" defer></script>
 </head>
 <body>
   <svg xmlns="http://www.w3.org/2000/svg" class="symbol-bank" aria-hidden="true" focusable="false">
@@ -37,7 +37,7 @@
   <header class="site-header">
     <div class="shell header-inner">
       <a class="brand" href="#home" aria-label="أوركس، الصفحة الرئيسية">
-        <img src="assets/wordmark.webp" alt="OREX" width="520" height="148">
+        <img src="assets/orex-wordmark-gold.png" alt="OREX" width="1120" height="323">
         <span lang="en" dir="ltr">TRADING ACADEMY</span>
       </a>
       <nav class="main-nav" id="main-nav" aria-label="القائمة الرئيسية">
@@ -185,6 +185,11 @@
         </div>
         <div class="chart-card">
           <div class="chart-heading"><div><span class="chart-caption">تدريب على الشموع</span><h3 id="chart-instrument"></h3></div><span class="simulation"><svg class="icon" aria-hidden="true"><use href="#i-candles"/></svg>بيانات افتراضية</span></div>
+          <ul class="chart-key" aria-label="دليل ألوان الشموع">
+            <li><i class="candle-up" aria-hidden="true"></i>صاعدة</li>
+            <li><i class="candle-down" aria-hidden="true"></i>هابطة</li>
+            <li><i class="candle-flat" aria-hidden="true"></i>دون تغيّر</li>
+          </ul>
           <div class="chart-wrap" id="chart-wrap"></div>
           <div class="scrubber"><label for="candle-range">الجلسة <b id="session-number"></b></label><input id="candle-range" type="range" min="1" max="18" value="12" dir="ltr"><span>من 18</span></div>
           <dl class="quotes" id="quotes"></dl>
@@ -225,7 +230,7 @@
   <footer id="contact">
     <div class="shell footer-inner">
       <div class="footer-identity">
-        <a class="brand footer-brand" href="#home" aria-label="أوركس، الرئيسية"><img src="assets/wordmark.webp" width="520" height="148" alt="OREX"><span dir="ltr" lang="en">TRADING ACADEMY</span></a>
+        <a class="brand footer-brand" href="#home" aria-label="أوركس، الرئيسية"><img src="assets/orex-wordmark-gold.png" width="1120" height="323" alt="OREX"><span dir="ltr" lang="en">TRADING ACADEMY</span></a>
         <p>دورات وتمارين عربية تساعدك على فهم حركة الأسعار وقياس المخاطرة قبل اتخاذ قرارك.</p>
       </div>
       <nav class="footer-col" aria-label="روابط الأكاديمية"><h3>الأكاديمية</h3><a href="#about">عن أوركس</a><a href="#courses">الدورات التدريبية</a><a href="#lab">مختبر السوق</a><a href="terms.html">الشروط والأحكام</a></nav>

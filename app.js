@@ -254,6 +254,10 @@ function makeCandles(market) {
   });
 }
 function valueLabel(number) { return number.toLocaleString("en-US",{minimumFractionDigits:markets[selectedMarket].digits,maximumFractionDigits:markets[selectedMarket].digits}); }
+function candleDirection(candle) {
+  if (candle.close === candle.open) return "flat";
+  return candle.close > candle.open ? "up" : "down";
+}
 function drawChart() {
   const width=530, height=196, left=10, plotRight=464, top=12, bottom=166;
   const min=Math.min(...candles.map(c=>c.low)), max=Math.max(...candles.map(c=>c.high));
@@ -266,9 +270,9 @@ function drawChart() {
   }
   candles.forEach((c,i) => {
     const mid=left+spacing*(i+.5), selected=i===selectedIndex;
-    const stroke=c.close>=c.open?"var(--gold)":"var(--body-text)";
+    const direction = candleDirection(c);
     const bodyTop=Math.min(y(c.open),y(c.close)), bodyHeight=Math.max(1.8,Math.abs(y(c.open)-y(c.close)));
-    marks += `<g class="hit" data-candle="${i}" aria-hidden="true"><rect x="${mid-spacing/2+.5}" y="2" width="${spacing-1}" height="${bottom+4}" rx="3" fill="${selected?"var(--gold-light)":"transparent"}" fill-opacity="${selected?".10":"1"}"/><line x1="${mid}" x2="${mid}" y1="${y(c.high)}" y2="${y(c.low)}" stroke="${stroke}" stroke-width="1.35"/><rect x="${mid-5}" y="${bodyTop}" width="10" height="${bodyHeight}" fill="${c.close>=c.open?stroke:"var(--panel)"}" stroke="${stroke}" stroke-width="1.3" rx=".7"/></g>`;
+    marks += `<g class="hit candle-${direction}" data-candle="${i}" aria-hidden="true"><rect x="${mid-spacing/2+.5}" y="2" width="${spacing-1}" height="${bottom+4}" rx="3" fill="${selected?"var(--gold-light)":"transparent"}" fill-opacity="${selected?".10":"1"}"/><line x1="${mid}" x2="${mid}" y1="${y(c.high)}" y2="${y(c.low)}" stroke="currentColor" stroke-width="1.35"/><rect x="${mid-5}" y="${bodyTop}" width="10" height="${bodyHeight}" fill="currentColor" stroke="currentColor" stroke-width="1.3" rx=".7"/></g>`;
     if ([0,5,11,17].includes(i)) marks += `<text x="${mid}" y="187" text-anchor="middle" class="tick">${i+1}</text>`;
   });
   chartWrap.innerHTML = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${width} ${height}" role="img" aria-label="رسم شموع تدريبي من 18 جلسة. يمكن تغيير الجلسة أيضاً من المؤشر أسفله.">${marks}</svg>`;
@@ -301,7 +305,7 @@ range.addEventListener("input",()=>selectCandle(Number(range.value)-1));
 chartWrap.addEventListener("click",event=>{const hit=event.target.closest("[data-candle]");if(hit)selectCandle(Number(hit.dataset.candle));});
 $$("[data-lab-answer]").forEach(button=>button.addEventListener("click",()=>{
   const c=candles[selectedIndex];
-  const direction=c.close===c.open?"flat":c.close>c.open?"up":"down";
+  const direction=candleDirection(c);
   const right=direction===button.dataset.labAnswer;
   $$("[data-lab-answer]").forEach(el=>{el.classList.toggle("chosen",el===button);el.setAttribute("aria-pressed",String(el===button));});
   const feedback=$("#lab-feedback");
