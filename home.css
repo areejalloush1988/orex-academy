@@ -12,7 +12,7 @@
 .embedded .nav-link.current::after { bottom: 2px; }
 
 .design-switch {
-  background: var(--black);
+  background: var(--canvas);
   border-bottom: 1px solid var(--line);
 }
 .design-switch[hidden] { display: none; }
@@ -29,7 +29,7 @@
 .design-switch a[aria-current], .design-switch a:hover { color: var(--gold-light); }
 .design-switch a[aria-current] { text-decoration: underline; text-underline-offset: .45rem; }
 
-.home-intro { background: var(--black); }
+.home-intro { background: var(--canvas); }
 .home-intro h1 { color: var(--ink); line-height: 1.5; letter-spacing: normal; }
 .home-intro h1 em { color: var(--gold-light); font-style: normal; }
 .intro-description { font-size: clamp(1rem, 1.3vw, 1.18rem); line-height: 1.95; color: var(--body-text); }
@@ -47,7 +47,7 @@
 .intro-link:hover { color: var(--ink); text-decoration-color: var(--gold-light); }
 
 .city-intro {
-  background: radial-gradient(ellipse at 20% 50%, #100d09, var(--black) 73%);
+  background: var(--canvas);
 }
 .city-content {
   display: grid;
@@ -71,7 +71,7 @@
   align-self: center;
   min-width: 0;
   outline: 1px solid var(--line);
-  background: var(--black);
+  background: var(--canvas);
 }
 .city-picture img {
   display: block;
@@ -80,7 +80,7 @@
   object-fit: contain;
 }
 
-.workshop-intro { background: #11110f; }
+.workshop-intro { background: var(--canvas); }
 .workshop-layout {
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(0, .96fr);
@@ -131,7 +131,7 @@
   width: min(100%, 25.5rem);
   padding: 1.1rem 1.45rem .8rem;
   color: var(--ink);
-  background: #11110ff7;
+  background: var(--panel);
   border: 1px solid var(--gold-line);
 }
 .exercise-balance, .risk-result, .journal-actions { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .25rem .7rem; }
@@ -152,7 +152,7 @@
   color: var(--body-text);
   font: 700 1rem/1.4 var(--latin);
 }
-.risk-rates input:checked + span { background: var(--gold-light); border-color: var(--gold-light); color: var(--on-gold); }
+.risk-rates input:checked + span { background: var(--button-gold); border-color: var(--gold-line); color: var(--on-gold); }
 .risk-rates input:focus-visible + span { outline: 2px solid var(--focus); outline-offset: 2px; }
 .risk-rates label:hover span { border-color: var(--gold-light); }
 .risk-result { border-top: 1px solid var(--line); padding-top: .65rem; }
